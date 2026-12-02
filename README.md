@@ -1,2 +1,1 @@
-# Conecta-salud-
-Sitio web de Telemedicine y obesidad adolescente 
+# Conecta: Salud en movimiento\n\nSitio de divulgación educativa sobre obesidad, telemedicina, acompañamiento y salud digital. Incluye encabezado institucional, escudo extraído del cartel compartido, materia, feria, grupo, equipo, biblioteca de lecturas y check-in reflexivo no persistente.\n\n## Publicar en GitHub Pages\n1. Crea un repositorio público, por ejemplo `conecta-salud`.\n2. Sube `index.html` y `escudo.png` a la raíz del repositorio.\n3. En Settings → Pages, selecciona Deploy from a branch.\n4. Selecciona `main` y `/ (root)` y guarda.\n5. La URL publicada suele ser `https://TU-USUARIO.github.io/conecta-salud/`.\n\nEl check-in no guarda ni transmite datos.\n
